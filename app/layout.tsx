@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import { AuthProvider } from "./providers";
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -21,11 +21,11 @@ export default function RootLayout({
         className={`h-full antialiased`}
       >
         <body className="min-h-full flex flex-col">
-          <AuthProvider>
+      
             <Header />
              {children}
             <Footer />
-          </AuthProvider>
+        
         </body>
       </html>
   );

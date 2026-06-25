@@ -6,7 +6,7 @@ export default () => {
         <header className="flex flex-col lg:flex-row justify-between items-center my-5">
             <div className="flex w-full lg:w-auto items-center justify-between">
                 <a href="/" className="text-lg">
-                    <span className="font-bold text-slate-800">نوشت افزار</span><span className="text-slate-500">دایان</span>
+                    <span className="font-bold text-slate-800">نوشت افزار</span><span className="text-slate-500 font-bold ">دایان</span>
                 </a>
                 <div className="block lg:hidden">
                     <button id="astronav-menu" aria-label="Toggle Menu">
